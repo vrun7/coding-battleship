@@ -18,7 +18,7 @@ const server = createServer(app);
 // ✅ ALLOWED ORIGINS FOR FRONTEND
 const allowedOrigins = [
   process.env.CLIENT_ORIGIN,       // Your deployed frontend (Netlify/Vercel/Render)
-  "https://coding-clash-rho.vercel.app",         // Local development
+  "https://coding-battleship.vercel.app",         // Local development
 ];
 
 // ✅ CORS MIDDLEWARE
